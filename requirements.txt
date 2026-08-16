@@ -1,0 +1,2 @@
+# No external packages are required.
+# CultureFit AI currently uses Python standard libraries only.
